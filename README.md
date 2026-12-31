@@ -14,7 +14,7 @@
 
 ### 👩‍💻 About me
 
-I've worked in developer support for **3+ years**, helping developers with everything from authentication and payloads to data mapping.
+I work as a Developer Support Engineer, helping developers with everything from authentication and payloads to data mapping.
 
 - 🔍 I reproduce issues, find the cause, and write escalations developers can act on
 - 📝 I write API guides, help articles, and troubleshooting steps
